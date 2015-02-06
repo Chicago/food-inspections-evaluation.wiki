@@ -10,7 +10,7 @@ The City of Chicago maintains these wiki pages to track the project development,
 * Improve the speed of the code
 * Reduce the need for human interaction during the execution of the code
 
-### v1.5
+### v1.5 (Public release)
 * Include fully reproducible documentation written in [knitr](http://yihui.name/knitr/)
 
 ### v1.6
