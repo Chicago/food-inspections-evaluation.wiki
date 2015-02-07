@@ -14,4 +14,4 @@ The City of Chicago maintains these wiki pages to track the project development,
 * Include fully reproducible documentation written in [knitr](http://yihui.name/knitr/)
 
 ### v1.6
-* Retrieve data from the portal using [RSocrata](https://github.com/Chicago/RSocrata)
+* Retrieve data from the portal using [RSocrata](https://github.com/Chicago/RSocrata). Dependent on completion of v1.6 of RSocrata.
