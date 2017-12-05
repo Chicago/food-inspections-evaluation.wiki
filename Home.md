@@ -19,7 +19,9 @@ The City of Chicago maintains these wiki pages to track the project development,
 ### v2.0.0
 
 #### Objective
-Purpose of the v2.0.0 release is to consolidate the number of public and private repositories required to run this project. 
+Purpose of the v2.0.0 release is to consolidate the number of public and private repositories required to run this project.
+
+This code is being given the v2.0.0 moniker since it'll likely not be backward compatible.
 
 #### High-level tasks
 The evaluation code is public code which represents a generalized version of the code that runs the daily model. In reality, the evaluation is simply a special case of the model. The code should reflect this.
