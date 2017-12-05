@@ -15,3 +15,15 @@ The City of Chicago maintains these wiki pages to track the project development,
 
 ### v1.6
 * Retrieve data from the portal using [RSocrata](https://github.com/Chicago/RSocrata). Dependent on completion of v1.6 of RSocrata.
+
+### v2.0.0
+
+#### Objective
+Purpose of the v2.0.0 release is to consolidate the number of public and private repositories required to run this project. 
+
+#### High-level tasks
+The evaluation code is public code which represents a generalized version of the code that runs the daily model. In reality, the evaluation is simply a special case of the model. The code should reflect this.
+
+The application code is a Shiny app that's too "baked-in" to the model to be released separately. This is a simple application, so a model-view-controller framework should be the objective.
+
+The `REPORTS` folder should be reduced and the journal article broken-out to a separate repository. 
